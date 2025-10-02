@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LED Running Text</title>
+<style>
+  body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .led-container {
+    width: 100%;
+    max-width: 800px;
+    overflow: hidden;
+    background: #900; /* dark red background */
+    border: 4px solid #222;
+    padding: 10px 0;
+  }
+
+  .led-text {
+    display: inline-block;
+    white-space: nowrap;
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 40px;
+    color: #fFF;
+    text-shadow: 
+      0 0 5px #f00,
+      0 0 10px #f00,
+      0 0 20px #ff3333,
+      0 0 30px #ff5555;
+    animation: scroll-left 12s linear infinite;
+  }
+
+  @keyframes scroll-left {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+</style>
+</head>
+<body>
+  <div class="led-container">
+    <div class="led-text">
+      🖕( •_•)🖕 GONJANG GANJING, SKUY ANJING! 🖕(•_• )🖕
+    </div>
+  </div>
+</body>
+</html>
